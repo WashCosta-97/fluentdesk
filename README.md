@@ -1,5 +1,7 @@
 # Fluent Desk
 
+Criado por **Washington Oliveira**.
+
 Escreva em português e envie em inglês ou espanhol, no próprio campo de texto. O Fluent Desk sugere a tradução quando você para de digitar e corrige o seu inglês. Tudo roda no seu computador: nenhum texto vai para a internet.
 
 Funciona no Microsoft Teams e em qualquer app ou site que você autorizar. Testado no Windows 11.
@@ -55,3 +57,7 @@ Cada versão publicada aqui é assinada. O app só instala um arquivo se a assin
 - **Bibliotecas:** CTranslate2 (MIT), SentencePiece (Apache 2.0), Qt e PySide6 (LGPL 3.0).
 
 A lista completa está em `LICENCAS.txt`, na pasta de instalação. Os modelos foram convertidos para CTranslate2 int8, sem outras alterações.
+
+## Autor
+
+© 2026 Washington Oliveira. Distribuído sob a [licença MIT](LICENSE).
